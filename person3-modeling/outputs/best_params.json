@@ -1,0 +1,20 @@
+{
+  "linear_regression": {
+    "lam": 0.1
+  },
+  "user_mean": {
+    "lam": 5
+  },
+  "recipe_mean": {
+    "lam": 10
+  },
+  "bias_model": {
+    "lam": 6
+  },
+  "latent_factor_model": {
+    "k": 10,
+    "lam_g": 50,
+    "lam_b": 6,
+    "best_iteration": 15
+  }
+}
