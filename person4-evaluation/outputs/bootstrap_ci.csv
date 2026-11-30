@@ -1,0 +1,5 @@
+model,MSE gain vs User mean,MSE 95% CI,MSE verdict,MAE gain vs Always 5,MAE 95% CI,MAE verdict
+Linear regression,-0.0406,"[-0.0441, -0.0369]",worse,-0.1621,"[-0.1640, -0.1603]",worse
+User mean (tuned),0.0088,"[0.0076, 0.0102]",better,-0.0946,"[-0.0972, -0.0921]",worse
+Bias model,0.0204,"[0.0187, 0.0223]",better,-0.0848,"[-0.0877, -0.0822]",worse
+Latent factor model,0.0204,"[0.0187, 0.0222]",better,-0.0848,"[-0.0876, -0.0822]",worse
