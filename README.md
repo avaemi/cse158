@@ -2,6 +2,11 @@
 
 Group project (4 people).
 
+## Final submission
+
+- **Workbook:** [view it as a web page](https://htmlpreview.github.io/?https://github.com/avaemi/cse158/blob/main/final/workbook.html) · [download `workbook.html`](final/workbook.html)
+- **Video:** https://youtu.be/olNKIx6kfh8
+
 ## Folder structure
 
 | Folder | Owner | What goes there |
